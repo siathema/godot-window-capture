@@ -1,6 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://dh0oj81pufivs"]
+[gd_scene format=3 uid="uid://dh0oj81pufivs"]
 
-[ext_resource type="Script" path="res://example.gd" id="1_jdh55"]
+[ext_resource type="Script" uid="uid://biqy40mu0kw8n" path="res://stream_display.gd" id="1_2jas5"]
 
-[node name="Node" type="Node"]
-script = ExtResource("1_jdh55")
+[node name="StreamDisplay" type="TextureRect" unique_id=1056166466]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_2jas5")
