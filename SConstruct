@@ -39,7 +39,7 @@ env = SConscript("godot-cpp/SConstruct", {"env": env, "customs": customs})
 
 
 env.Append(CPPPATH=["src/"])
-env.Append(LIBS=["xcb", "xcb-image"])
+env.Append(LIBS=["xcb", "xcb-image", "xcb-xfixes"])
 sources = Glob("src/*.cpp")
 
 if env["target"] in ["editor", "template_debug"]:
@@ -64,3 +64,7 @@ copy = env.Install("{}/bin/{}/".format(projectdir, env["platform"]), library)
 
 default_args = [library, copy]
 Default(*default_args)
+
+#Enable the compilation database tool
+env.Tool("compilation_db")
+env.CompilationDatabase('compile_commands.json')
